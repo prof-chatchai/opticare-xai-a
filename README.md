@@ -20,6 +20,16 @@ Python 3 with NumPy and SciPy (reference run: SciPy 1.17.0). The scripts read th
 
 Reference aggregates: 90 comparisons (39 ties, 51 strict), 505 disclosures under independent evidence versus 481 under coupled evidence (24/505 = 4.75%); 18 comparisons improve and none worsen.
 
+## Independent checks (`verification/`)
+
+| File | Purpose |
+|---|---|
+| `verification/verify_math.py` | Exact-arithmetic (`fractions`) checks of the pairwise Shapley coefficient identity (n = 2..6: support 2^(n-1), absolute sum 2, positive mass 1) and of the budget dynamic program against exhaustive subset search on 300 random decomposable instances. Needs only the standard library: `python -I verify_math.py` |
+| `verification/make_figures.py` | Regenerates the manuscript figures (vector PDF) from `results.json`, `milp_results.json` and `game_summary.csv`: `python -I make_figures.py <results.json> <milp_results.json> <game_summary.csv>` (Matplotlib, NumPy) |
+| `game_summary.csv` | Per-game aggregates (27 games) produced by `analyze.py`; summary counts only, no solver inputs |
+
+`verify_math.py` exercises the formulas and the dynamic program, not the archived instances or their structural relations. `results.json` and `milp_results.json` come from the archived evidence package, which is not redistributed here.
+
 ## Status
 
 Research prototype. The inputs are constructed or public benchmark instances; nothing here is clinically validated, and no result should be read as evidence of operational performance. Archived evidence packages are not redistributed in this repository.
