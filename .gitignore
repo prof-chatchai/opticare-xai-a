@@ -1,3 +1,6 @@
 *.zip
 __pycache__/
 *.pyc
+online_baseline_results.json
+*.egg-info/
+.pytest_cache/

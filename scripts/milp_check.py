@@ -1,6 +1,6 @@
 import numpy as np, scipy, json, zipfile, io, pathlib,time
 from scipy.optimize import milp,Bounds,LinearConstraint
-p=pathlib.Path(__file__).parent; z=zipfile.ZipFile(p.parent/'SNE27_original_coalition_audit.zip'); rows=json.loads(z.read('results.json'))['models']; out=[]
+p=pathlib.Path(__file__).resolve().parent.parent; z=zipfile.ZipFile(p.parent/'SNE27_original_coalition_audit.zip'); rows=json.loads(z.read('results.json'))['models']; out=[]
 for r in rows:
  a=np.load(io.BytesIO(z.read(f"model_{r['id']:03}.npz")))
  for pre in (True,False):

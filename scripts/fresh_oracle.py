@@ -1,5 +1,5 @@
 import sys,json,zipfile,pathlib,time
-p=pathlib.Path(__file__).resolve().parent
+p=pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0,str(next((p/'original').iterdir())))
 from workforce_engine.game_xai import fixture,apply_events
 from benchmarks.r35_exact_reference import exhaustive_primary

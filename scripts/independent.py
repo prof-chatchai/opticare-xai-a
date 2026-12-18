@@ -1,7 +1,7 @@
 # Independent exhaustive subset check, using integer-scaled endpoint scores.
 import itertools as it,json,zipfile,math,pathlib
 from fractions import Fraction
-p=pathlib.Path(__file__).parent
+p=pathlib.Path(__file__).resolve().parent.parent
 r=json.loads(zipfile.ZipFile(p.parent/'SNE27_original_coalition_audit.zip').read('results.json'))['models']; edges=json.loads(zipfile.ZipFile(p.parent/'SNE28_bound_transfer_audit.zip').read('results.json'))['pairs']; ref=json.loads((p/'results.json').read_text())['rows']; out=[]
 for row in ref:
  t,m,n=row['game']; i,j=row['pair']; ev=['RN_ABSENCE','AUTHORITY_UNKNOWN','DAILY_LIMIT_ONE','DEMAND_PLUS_TWO'][:n]; rr=[x for x in r if x['tasks']==t and x['mix']==m and set(x['coalition'])<=set(ev)]; v={x['id']:x['oracle'] for x in rr}; lo,hi=min(v.values()),max(v.values()); w={x['id']: (math.factorial(len(x['coalition'])-1)*math.factorial(n-len(x['coalition'])-1)*(1 if i in x['coalition'] else -1) if (i in x['coalition'])!=(j in x['coalition']) else 0) for x in rr}; truth=sum(w[k]*v[k] for k in v); counts=[]

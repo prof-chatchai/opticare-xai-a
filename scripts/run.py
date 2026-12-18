@@ -1,6 +1,6 @@
 import itertools as it, json, zipfile, math, pathlib, hashlib
 from fractions import Fraction as F
-p=pathlib.Path(__file__).parent; base=p.parent
+p=pathlib.Path(__file__).resolve().parent.parent; base=p.parent
 z=zipfile.ZipFile(base/'SNE27_original_coalition_audit.zip'); assert z.testzip() is None
 r=json.loads(z.read('results.json'))['models']; z2=zipfile.ZipFile(base/'SNE28_bound_transfer_audit.zip'); assert z2.testzip() is None
 edges=json.loads(z2.read('results.json'))['pairs']; events=['RN_ABSENCE','AUTHORITY_UNKNOWN','DAILY_LIMIT_ONE','DEMAND_PLUS_TWO']; out=[]

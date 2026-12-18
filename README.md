@@ -1,29 +1,61 @@
 # opticare-xai-a
 
-Scripts that reproduce the counts reported in Manuscript A (minimum evidence disclosure for certifying pairwise Shapley attribution rankings in constrained workforce-optimization games).
+## Overview
+
+Scripts that reproduce the counts reported in Manuscript A: the amount of evidence that must be disclosed to certify pairwise Shapley attribution rankings in constrained workforce-optimization games, when coalition problems share structural constraints.
 
 Authors: Chatchai Tritham, Chattabhorn Tritham, Supaphorn Akkapin and Pichitpong Soontornpipit.
 
-## Contents
+Status: research prototype. The inputs are constructed instances; nothing here is clinically validated, and no result should be read as evidence of operational performance. The archived input packages are not redistributed (see `docs/INPUTS.md`).
 
-| File | Purpose |
-|---|---|
-| `fresh_oracle.py`, `run.py`, `independent.py` | Enumeration oracle, the coupled/independent disclosure counts (90 pairwise comparisons) and the independent re-implementation |
-| `oracle_crosscheck.py`, `milp_check.py` | Cross-check against the oracle; matrix-level MILP rerun with presolve on and off |
-| `analyze.py` | Verifies the evidence manifest and aggregates the 90 comparisons into 27 per-game rows (`game_summary.csv`) |
-| `figures_r35.py` | Figures |
-| `environment.txt` | Interpreter and SciPy versions of the reference run |
+## Installation
 
-## Reproducing
+```bash
+pip install -e .          # package with the online baselines (standard library only)
+pip install -e ".[solver]"  # adds NumPy and SciPy for the matrix-level MILP rerun
+pip install -e ".[dev]"     # pytest and formatters
+```
 
-Python 3 with NumPy and SciPy (reference run: SciPy 1.17.0). The scripts read the archived input packages `SNE27_original_coalition_audit.zip`, `SNE28_bound_transfer_audit.zip` and the evidence archive from the directory above the scripts. These archives are not included: their redistribution has not been cleared. Request them from the authors, place them as described in each script, then run `python fresh_oracle.py`, `python run.py`, `python independent.py`.
+Reference environment: Python 3.13 and SciPy 1.17.0 (`docs/environment.txt`).
 
-Reference aggregates: 90 comparisons (39 ties, 51 strict), 505 disclosures under independent evidence versus 481 under coupled evidence (24/505 = 4.75%); 18 comparisons improve and none worsen.
+## Quickstart
 
-## Status
+With the three input files described in `docs/INPUTS.md` in place:
 
-Research prototype. The inputs are constructed or public benchmark instances; nothing here is clinically validated, and no result should be read as evidence of operational performance. Archived evidence packages are not redistributed in this repository.
+```bash
+python scripts/online_baseline.py SNE27_original_coalition_audit.zip \
+    SNE28_bound_transfer_audit.zip results.json online_baseline_results.json
+```
 
-## Licence
+Reference output (90 pairwise comparisons): the offline minima total 505 disclosures under independent evidence and 481 under coupled evidence. The online greedy policy, which does not know the true values or the target sign, needs 530 and 496; a uniformly random order needs 536.8 and 524.8 on average over 200 permutations per pair (seed 20261218). The coupled system is better than the independent one on 18 pairs and worse on none under the greedy policy. The run takes about one minute.
+
+## Repository Structure
+
+- `src/opticare_xai_a/`: package; `online_baseline.py` holds the greedy and random disclosure baselines
+- `scripts/`: command-line scripts for the experiments (`run.py`, `independent.py`, `fresh_oracle.py`, `oracle_crosscheck.py`, `milp_check.py`, `analyze.py`, `figures_r35.py`, `online_baseline.py`)
+- `tests/`: unit tests for the online baselines
+- `docs/`: input description and the reference environment
+
+## Examples
+
+None yet. `tests/test_online_baseline.py` contains two-coordinate cases that can be checked by hand.
+
+## Notebooks
+
+None.
+
+## Testing
+
+```bash
+pytest tests -v
+```
+
+The tests cover the bound computation, the sign-certification rule and both policies on small cases. They do not re-run the archived experiments.
+
+## Citation
+
+No citation is available yet. Please cite the manuscript once it is published.
+
+## License
 
 MIT, see `LICENSE`.
