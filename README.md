@@ -32,7 +32,7 @@ Reference output (90 pairwise comparisons): the offline minima total 505 disclos
 ## Repository Structure
 
 - `src/opticare_xai_a/`: package; `online_baseline.py` holds the greedy and random disclosure baselines
-- `scripts/`: command-line scripts for the experiments (`run.py`, `independent.py`, `fresh_oracle.py`, `oracle_crosscheck.py`, `milp_check.py`, `analyze.py`, `figures_r35.py`, `online_baseline.py`)
+- `scripts/`: command-line scripts for the experiments (`run.py`, `independent.py`, `fresh_oracle.py`, `oracle_crosscheck.py`, `milp_check.py`, `analyze.py`, `figures_r35.py`, `make_figures.py`, `verify_math.py`, `online_baseline.py`)
 - `tests/`: unit tests for the online baselines
 - `docs/`: input description and the reference environment
 
