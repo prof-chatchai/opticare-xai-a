@@ -4,3 +4,4 @@ __pycache__/
 online_baseline_results.json
 *.egg-info/
 .pytest_cache/
+verify_math.log

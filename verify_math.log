@@ -1,6 +1,0 @@
-n=2: pairwise coefficient identity, support 2^(n-1), |a|_1=2, positive mass 1 -> OK
-n=3: pairwise coefficient identity, support 2^(n-1), |a|_1=2, positive mass 1 -> OK
-n=4: pairwise coefficient identity, support 2^(n-1), |a|_1=2, positive mass 1 -> OK
-n=5: pairwise coefficient identity, support 2^(n-1), |a|_1=2, positive mass 1 -> OK
-n=6: pairwise coefficient identity, support 2^(n-1), |a|_1=2, positive mass 1 -> OK
-Proposition 3 DP == exhaustive subset search on 300 random decomposable instances (unit costs) -> OK
