@@ -34,7 +34,7 @@ Reference output (90 pairwise comparisons): the offline minima total 505 disclos
 - `src/opticare_xai_a/`: package; `online_baseline.py` holds the greedy and random disclosure baselines
 - `scripts/`: command-line scripts for the experiments (`run.py`, `independent.py`, `fresh_oracle.py`, `oracle_crosscheck.py`, `milp_check.py`, `analyze.py`, `figures_r35.py`, `make_figures.py`, `verify_math.py`, `online_baseline.py`)
 - `tests/`: unit tests for the online baselines
-- `docs/`: input description and the reference environment
+- `docs/`: input description, the reference environment, and `WP2_v030_extensions.md` (v0.3.0 nurse-rostering scripts: zero-gap re-solves, LP counter, Set B, sensitivity, reduction check)
 
 ## Examples
 

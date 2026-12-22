@@ -2,7 +2,7 @@
 
 Scripts: `scripts/wp2_nrp_games.py`, `scripts/wp2_nrp_disclosure.py`, `scripts/wp2_bootstrap.py` (manuscript section "Exploratory games from public nurse-rostering instances").
 
-Instance files are **not** included: no licence statement was found. Download `instances1_24.zip` from https://schedulingbenchmarks.org/nrp/ (Brucker et al., J. Heuristics 16(4), 2010, doi:10.1007/s10732-008-9099-6). Archive used: SHA-256 `43e0036d9111e352cfbc42d0f351a5a150e3d467b5366cc4176e9726515d01a7`.
+Instance files are **not** included: no licence statement was found. Download `instances1_24.zip` from https://schedulingbenchmarks.org/nrp/ (the instance site cites Burke and Curtois, EJOR 237(1), 2014, doi:10.1016/j.ejor.2014.01.039; see also Brucker et al., J. Heuristics 16(4), 2010, doi:10.1007/s10732-008-9099-6). Archive used: SHA-256 `43e0036d9111e352cfbc42d0f351a5a150e3d467b5366cc4176e9726515d01a7`.
 
 ```
 python -I scripts/wp2_nrp_games.py <instances dir> games.json 1 2 3 4 5 6 7 10 11 12 18   # NRP_TL=120 (s per MILP, HiGHS via scipy)
