@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2 (2026-12-24)
+
+- Author list updated to match the manuscript: Chatchai Tritham, Chattabhorn Tritham, Pichitpong Soontornpipit (corresponding author) in `CITATION.cff` and `README.md`. No code changes.
+
 ## 0.3.1 (2026-12-24)
 
 - Added `scripts/make_tab_nrp.py`: builds the per-instance nurse-rostering table (manuscript Table `tab:nrp`) from the disclosure log and stops if the totals differ from the manuscript (66 / 316 / 257). Usage in `docs/WP2_nurse_rostering.md`.

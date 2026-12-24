@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "opticare-xai-a: scripts for the OptiCare-XAI Manuscript A experiments"
 type: software
-version: 0.3.1
+version: 0.3.2
 date-released: "2026-12-24"
 license: MIT
 repository-code: "https://github.com/prof-chatchai/opticare-xai-a"
@@ -15,14 +15,6 @@ authors:
     given-names: Chattabhorn
     orcid: "https://orcid.org/0009-0003-2408-7374"
     affiliation: "International College, Rajamangala University of Technology Krungthep, Bangkok, Thailand"
-  - family-names: Akkapin
-    given-names: Supaphorn
-    orcid: "https://orcid.org/0009-0005-0114-8220"
-    affiliation: "International College, Rajamangala University of Technology Krungthep, Bangkok, Thailand"
-  - family-names: Chandharakool
-    given-names: Somprattana
-    orcid: "https://orcid.org/0009-0007-7243-0500"
-    affiliation: "Pranangklao Hospital, Ministry of Public Health, Nonthaburi, Thailand"
   - family-names: Soontornpipit
     given-names: Pichitpong
     orcid: "https://orcid.org/0000-0002-3281-0134"

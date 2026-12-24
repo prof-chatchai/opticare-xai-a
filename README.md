@@ -4,7 +4,7 @@
 
 Scripts that reproduce the counts reported in Manuscript A: the amount of evidence that must be disclosed to certify pairwise Shapley attribution rankings in constrained workforce-optimization games, when coalition problems share structural constraints.
 
-Authors: Chatchai Tritham, Chattabhorn Tritham, Supaphorn Akkapin, Somprattana Chandharakool and Pichitpong Soontornpipit (corresponding author).
+Authors: Chatchai Tritham, Chattabhorn Tritham and Pichitpong Soontornpipit (corresponding author).
 
 Status: research prototype. The inputs are constructed instances; nothing here is clinically validated, and no result should be read as evidence of operational performance. The archived input packages are not redistributed (see `docs/INPUTS.md`).
 

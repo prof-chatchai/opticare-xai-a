@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "opticare-xai-a"
-version = "0.3.1"
+version = "0.3.2"
 description = "Scripts for the OptiCare-XAI Manuscript A experiments on evidence certification of pairwise Shapley rankings"
 readme = "README.md"
 requires-python = ">=3.9"
