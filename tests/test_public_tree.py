@@ -25,6 +25,6 @@ def test_uncleared_values_are_absent():
 
 def test_no_machine_specific_path():
     bad = re.compile(r"[A-Za-z]:[\\/]+(?:Users|AVS|PhD|xampp)\b|/home/[a-z]+/")
-    assert bad.search("D:/AVS/x") and bad.search("C:\\Users\\x") and not bad.search("https://example.org")
+    assert bad.search("D:" + "/AVS/x") and bad.search("C:" + "\\Users\\x") and not bad.search("https://example.org")
     text = [f for f in tracked() if f.endswith((".py", ".md", ".json", ".toml", ".yml", ".ipynb", ".csv")) and f != "tests/test_public_tree.py"]
     assert not [f for f in text if bad.search((B / f).read_text(encoding="utf8"))]
