@@ -1,0 +1,8 @@
+{
+ "cases": 942,
+ "ties": 358,
+ "minimum_mismatch": 0,
+ "witness_invalid": 0,
+ "budget_value_mismatch": 0,
+ "seconds": 45.0
+}

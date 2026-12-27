@@ -1,0 +1,41 @@
+claim_id,claim,value,result_file,code,manuscript_location,in_text
+NRP-A-1,minimum box/matching/lattice,316 to 257,lattice_all.json;nrp_followup.json,lattice_all_coalitions.py,"Table 6, Fig. 2",YES
+NRP-A-2,lattice minimum over all coalitions,200,lattice_all.json,lattice_all_coalitions.py,Table 6,YES
+NRP-A-3,"charged saving, matching",13.2\%,nrp_followup.json,build_artifacts.py,Table 6,YES
+NRP-A-4,"charged saving, lattice",25.9\%,lattice_all.json,build_artifacts.py,Table 6,YES
+NRP-A-5,joint minima,"124, 97 and 83",lattice_all.json,joint_recheck.py,"Table 6, B2",YES
+NRP-A-6,"joint saving, matching",21.8\%,lattice_all.json,joint_recheck.py,text,YES
+NRP-A-7,"joint saving, lattice",33.1\%,lattice_all.json,joint_recheck.py,text,YES
+NRP-A-8,online greedy,"363, 330 and 282",nrp_followup.json,nrp_followup.py,Table 6,YES
+NRP-B-1,minimum box/matching/lattice,"319, 239",lattice_all.json;nrp_followup.json,lattice_all_coalitions.py,"Table 6, Fig. 2",YES
+NRP-B-2,lattice minimum over all coalitions,198,lattice_all.json,lattice_all_coalitions.py,Table 6,YES
+NRP-B-3,"charged saving, matching",18.2\%,nrp_followup.json,build_artifacts.py,Table 6,YES
+NRP-B-4,"charged saving, lattice",27.6\%,lattice_all.json,build_artifacts.py,Table 6,YES
+NRP-B-5,joint minima,"117, 102 and 80",lattice_all.json,joint_recheck.py,"Table 6, B2",YES
+NRP-B-6,"joint saving, matching",12.8\%,lattice_all.json,joint_recheck.py,text,YES
+NRP-B-7,"joint saving, lattice",31.6\%,lattice_all.json,joint_recheck.py,text,YES
+NRP-B-8,online greedy,"349, 300 and 261",nrp_followup.json,nrp_followup.py,Table 6,YES
+NRP-B-9,"lattice total, supported coordinates only",202 instead of 198,lattice_all.json,lattice_all_coalitions.py,text,YES
+NRP-M-1,matching along the other stressor,259 in Set A and 258 in Set B,r35_checks.json,r35_checks.py,text,YES
+NRP-M-2,best matching,235 and 227,r35_checks.json,r35_checks.py,text,YES
+NRP-M-3,worst matching,281 and 270,r35_checks.json,r35_checks.py,text,YES
+NRP-S-1,weights divided by ten,and 200 disclosures,lattice_all.json,lattice_all_coalitions.py,text,YES
+NRP-I-1,"intermediate design, lattice",and 162.,lattice_all.json,lattice_all_coalitions.py,text,YES
+SCALE-1,greedy optimal,optimal in 24 games,scale_monotone.json,nrp_followup.py,Table 7,YES
+THM-1,distinct family-set pairs,"14{,}169",mono_distinct.json,count_distinct.py,text,YES
+THM-2,disclosure-set checks,"31{,}966",mono_R35.json,monotone_hardness_check.py,text,YES
+PRO-1,comparisons with valid relations,"all 2{,}792 comparisons",prospective_4..7.json,prospective_study.py,Section 6.7,YES
+PRO-2,comparisons under wrong relations,"1{,}336 comparisons",prospective_4..7.json,prospective_study.py,Section 6.7,YES
+PRO-3,contradictions detected,"In 1{,}043 of them",prospective_4..7.json,prospective_study.py,Section 6.7,YES
+PRO-4,certificates under wrong relations,"It issued 293 certificates, a coverage of 22\%, and 75 of these (26\%) gave",prospective_4..7.json,prospective_study.py,Section 6.7,YES
+PRO-5,"mean runs, width rule",6.4 runs with four players and 17.1 with seven,"prospective_4,7.json",prospective_study.py,Section 6.7,YES
+PRO-6,"mean runs, random order",6.8 and 28.0,"prospective_4,7.json",prospective_study.py,Section 6.7,YES
+SOLVE-1,"re-solved values, both sets",all 336 values agreed,resolve_comparison.json,nrp_recheck.py;compare_resolve.py,Section 6.5,YES
+SOLVE-2,"re-solved values, sensitivity",all 288 values agreed,resolve_comparison.json,nrp_recheck_sens.py;compare_resolve.py,Section 6.5,YES
+ARCH-1,archived certificates confirmed,all 180 archived certificates,archived_input_audit.json,audit_archived_inputs.py,Code availability,YES
+LP-1,box with relaxation bounds,132 disclosures in Set A and 166 in Set B,"lp_bounds_A,B.json",lp_bounds.py,Section 6.5,YES
+LP-2,lattice with relaxation bounds,both together need 104 and 116,"lp_bounds_A,B.json",lp_bounds.py,Section 6.5,YES
+THM-3,full-table disclosure sets,all 534 disclosure sets tried,theorem_region.json,theorem_checks_v2.py,Section 4.2,YES
+THM-4,complete smallest instance,"all 1{,}285{,}624 disclosure sets within the budget $b=7$",theorem_instance.json,theorem_checks_v2.py,Section 4.2,YES
+FAIR-1,random order over the pool of the greedy rule,would need 753 disclosures,policy_fairness.json,policy_fairness.py,Section 6.4,YES
+SOLVE-3,wrapper and matrix counts reconciled,"the 17 wrong matrix results are these 12 and 5, and the 43 scenarios",solver_144_reconciliation.json,solver_audit/,Appendix C,YES

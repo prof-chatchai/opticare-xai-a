@@ -1,3 +1,3 @@
 # Notebooks
 
-None yet. Notebooks added here follow the standard naming `01_setup.ipynb`, `02_data.ipynb`, `03_results.ipynb`, are re-runnable from top to bottom, and have their outputs cleared before commit.
+The notebooks are written and executed by `python scripts/make_notebooks.py` and stored without outputs. Edit that script, not the notebooks. Cells that need `data/nrp/` print `SKIPPED` when it is absent.

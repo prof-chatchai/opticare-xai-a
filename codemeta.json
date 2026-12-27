@@ -1,0 +1,31 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "opticare-xai-a",
+  "description": "Minimum disclosure for certified pairwise Shapley rankings",
+  "version": "0.4.0rc1",
+  "developmentStatus": "wip",
+  "codeRepository": "https://github.com/prof-chatchai/opticare-xai-a",
+  "programmingLanguage": "Python",
+  "runtimePlatform": "Python 3.11",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0000-0001-7899-228X",
+      "givenName": "Chatchai",
+      "familyName": "Tritham"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0003-2408-7374",
+      "givenName": "Chattabhorn",
+      "familyName": "Tritham"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0000-0002-3281-0134",
+      "givenName": "Pichitpong",
+      "familyName": "Soontornpipit"
+    }
+  ]
+}

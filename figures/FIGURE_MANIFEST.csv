@@ -1,0 +1,8 @@
+figure,source,script,caption
+fig_region3d,src/opticare_xai_a/certificate.py,scripts/make_result_figures.py,"Constructed illustration, not data. Admissible values of three coordinates; grey: plane where the weighted sum is zero."
+fig_savings_heatmap,results/expected/nrp_followup.json;results/expected/lattice_all.json,scripts/make_result_figures.py,"Disclosures saved against the independent box, per instance (minimum per comparison, summed over six comparisons)."
+fig_relaxation,results/expected/lp_bounds_A.json;results/expected/lp_bounds_B.json,scripts/make_result_figures.py,Minimum disclosures with and without lower bounds from linear relaxations. On these models relaxation bounds save more than nesting.
+fig_prospective,results/expected/prospective_4.json;results/expected/prospective_5.json;results/expected/prospective_6.json;results/expected/prospective_7.json,scripts/make_result_figures.py,"Mean number of coalition values requested before a certificate is issued; synthetic games, closing relations, strict comparisons."
+fig_wrong_relations,results/expected/misspecification.json,scripts/make_result_figures.py,"Outcome of certification under wrong relations, width rule. A false relation is not always detected."
+fig_greedy_optimal,results/expected/scale_monotone.json,scripts/make_result_figures.py,"Greedy against optimal disclosure sets, synthetic monotone games with five to eight players; larger marks are coinciding games."
+fig_nrp,results/expected/nrp_followup.json;results/expected/lattice_all.json,scripts/build_artifacts.py,Disclosures per benchmark instance (manuscript Figure 2).

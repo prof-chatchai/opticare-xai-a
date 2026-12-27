@@ -1,0 +1,52 @@
+{
+ "instances": [
+  {
+   "graph": "edge",
+   "players": 31,
+   "unknown": 27,
+   "tau": 1,
+   "s": 6,
+   "relations_enumerated": 405,
+   "b0=0": {
+    "budget": 6,
+    "sets": 397594,
+    "certifiable": false,
+    "vertex_cover_exists": false
+   },
+   "b0=1": {
+    "budget": 7,
+    "sets": 1285624,
+    "certifiable": true,
+    "vertex_cover_exists": true
+   }
+  },
+  {
+   "graph": "path3",
+   "players": 39,
+   "unknown": 61,
+   "tau": 1,
+   "s": 14,
+   "relations_enumerated": 1159,
+   "tau_family": 15
+  },
+  {
+   "graph": "triangle",
+   "players": 47,
+   "unknown": 110,
+   "tau": 2,
+   "s": 26,
+   "relations_enumerated": 2530,
+   "tau_family": 28
+  },
+  {
+   "graph": "K4",
+   "players": 55,
+   "unknown": 266,
+   "tau": 3,
+   "s": 64,
+   "relations_enumerated": 7182,
+   "tau_family": 67
+  }
+ ],
+ "seconds": 6.6
+}

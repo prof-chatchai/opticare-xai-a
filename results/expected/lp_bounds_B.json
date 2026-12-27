@@ -1,0 +1,115 @@
+{
+ "set": "B",
+ "scipy": "1.17.1",
+ "games": {
+  "1": {
+   "tight": 16,
+   "lp_seconds": 0.17,
+   "minimum": {
+    "box": 33,
+    "lattice": 18,
+    "box+LP": 12,
+    "lattice+LP": 7
+   }
+  },
+  "2": {
+   "tight": 0,
+   "lp_seconds": 0.38,
+   "minimum": {
+    "box": 34,
+    "lattice": 22,
+    "box+LP": 30,
+    "lattice+LP": 22
+   }
+  },
+  "3": {
+   "tight": 4,
+   "lp_seconds": 0.67,
+   "minimum": {
+    "box": 30,
+    "lattice": 18,
+    "box+LP": 28,
+    "lattice+LP": 18
+   }
+  },
+  "4": {
+   "tight": 16,
+   "lp_seconds": 0.64,
+   "minimum": {
+    "box": 34,
+    "lattice": 22,
+    "box+LP": 11,
+    "lattice+LP": 9
+   }
+  },
+  "5": {
+   "tight": 16,
+   "lp_seconds": 0.93,
+   "minimum": {
+    "box": 34,
+    "lattice": 24,
+    "box+LP": 11,
+    "lattice+LP": 10
+   }
+  },
+  "6": {
+   "tight": 16,
+   "lp_seconds": 1.58,
+   "minimum": {
+    "box": 33,
+    "lattice": 20,
+    "box+LP": 11,
+    "lattice+LP": 9
+   }
+  },
+  "7": {
+   "tight": 16,
+   "lp_seconds": 2.02,
+   "minimum": {
+    "box": 33,
+    "lattice": 20,
+    "box+LP": 11,
+    "lattice+LP": 9
+   }
+  },
+  "11": {
+   "tight": 16,
+   "lp_seconds": 13.74,
+   "minimum": {
+    "box": 30,
+    "lattice": 18,
+    "box+LP": 13,
+    "lattice+LP": 8
+   }
+  },
+  "12": {
+   "tight": 0,
+   "lp_seconds": 87.94,
+   "minimum": {
+    "box": 28,
+    "lattice": 18,
+    "box+LP": 26,
+    "lattice+LP": 15
+   }
+  },
+  "18": {
+   "tight": 12,
+   "lp_seconds": 14.67,
+   "minimum": {
+    "box": 30,
+    "lattice": 18,
+    "box+LP": 13,
+    "lattice+LP": 9
+   }
+  }
+ },
+ "totals": {
+  "box": 319,
+  "lattice": 198,
+  "box+LP": 166,
+  "lattice+LP": 116
+ },
+ "invalid_bounds": 0,
+ "seconds": 125.6,
+ "note": "coalition values and relaxation bounds removed; they are not distributed (docs/PROVENANCE.md)"
+}

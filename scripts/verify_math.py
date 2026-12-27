@@ -110,5 +110,5 @@ for _ in range(300):
     assert b1 == b2, (b1, b2)
     n_ok += 1
 log.append(f"Proposition 3 DP == exhaustive subset search on {n_ok} random decomposable instances (unit costs) -> OK")
-pathlib.Path("verify_math.log").write_text("\n".join(log), encoding="utf-8")
+pathlib.Path(__file__).parent.parent.joinpath("reports", "verify_math.log").write_text("\n".join(log), encoding="utf-8")
 print("\n".join(log))

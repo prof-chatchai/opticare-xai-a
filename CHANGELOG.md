@@ -1,5 +1,32 @@
 # Changelog
 
+## 0.4.0rc1 (not released)
+
+### Fixed
+Release v0.3.2 contains three input defects in `online_baseline.py`. Each can produce a wrong certificate on malformed input.
+
+- A disclosed value outside the box was accepted. Example: value 5 in the box [0, 1].
+- Components that share a coordinate were counted twice. Example: weights (-3, -3, 3) on a chain a <= b <= c with b = 1 gave [-6, -3]; the exact interval is [-3, 0].
+- A reversed interval such as [1, -1] was reported as a certificate.
+
+All three now raise `EvidenceError`. The 90 archived comparisons contain none of these inputs. All 180 archived certificates and minima were recomputed and agree, and the totals stay 505 and 481.
+
+### Corrected documentation
+- The lattice total of the second stressor set is 198. v0.3.2 states 202, which counts supported coalitions only.
+
+### Added
+- `certificate.py`: exact certificates for relations that share coordinates.
+- `scripts/theorem_checks_v2.py`: a second, separately written set of checks for the hardness theorem, the greedy bound and the dynamic program.
+- `scripts/lp_bounds.py`: disclosure counts with bounds from linear relaxations.
+- `scripts/policy_fairness.py`: coordinates available to the greedy and the random policy.
+- `scripts/prospective_study.py`, `scripts/misspecification_rows.py`: study of valid and wrong relations.
+- `scripts/solver_audit/`: matrix-level solver checks (inputs not included).
+- `scripts/make_result_figures.py`: six figures in PDF, SVG and PNG, drawn from the result files; `figures/FIGURE_MANIFEST.csv`.
+- Notebooks `00` to `08`, regression tests, `evidence/claims.csv`, and CI on Linux and Windows.
+
+### Not distributed
+- `data/nrp/` and the raw values inside `lp_bounds_*.json`. Steps that need them are skipped and say so.
+
 ## 0.3.2 (2026-12-24)
 
 - Author list updated to match the manuscript: Chatchai Tritham, Chattabhorn Tritham, Pichitpong Soontornpipit (corresponding author) in `CITATION.cff` and `README.md`. No code changes.

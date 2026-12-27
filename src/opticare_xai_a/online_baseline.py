@@ -24,6 +24,8 @@ import random
 import zipfile
 from fractions import Fraction
 
+from opticare_xai_a.certificate import EvidenceError
+
 EVENTS = ["RN_ABSENCE", "AUTHORITY_UNKNOWN", "DAILY_LIMIT_ONE", "DEMAND_PLUS_TWO"]
 PERMUTATIONS_PER_PAIR = 200
 SEED = 20261218
@@ -35,6 +37,15 @@ def bounds(weights, ids, lo, hi, components, revealed, coupled):
     ``revealed`` maps coordinate id to its revealed value. In the coupled system each
     component ``(a, b, equal)`` is a pair constrained by a <= b (or a == b when ``equal``).
     """
+    if lo > hi:
+        raise EvidenceError(f"reversed box [{lo}, {hi}]")
+    for k, value in revealed.items():
+        if k not in weights or not lo <= value <= hi:
+            raise EvidenceError(f"disclosed {k!r} = {value} is unknown or outside [{lo}, {hi}]")
+    if coupled:
+        used = [k for a, b, _ in components for k in (a, b)]
+        if len(used) != len(set(used)):
+            raise EvidenceError("components share a coordinate; use certificate.bounds instead")
     lower = {k: revealed.get(k, lo) for k in ids}
     upper = {k: revealed.get(k, hi) for k in ids}
     low = high = Fraction(0)
@@ -63,6 +74,8 @@ def bounds(weights, ids, lo, hi, components, revealed, coupled):
 
 def certified(low, high):
     """True when the interval [low, high] fixes the sign of the target."""
+    if low > high:
+        raise EvidenceError(f"reversed interval [{low}, {high}]")
     return low > 0 or high < 0 or (low == 0 and high == 0)
 
 

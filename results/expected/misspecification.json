@@ -1,0 +1,138 @@
+{
+ "valid width": {
+  "comparisons": 2792,
+  "certified": 2792,
+  "wrong": 0,
+  "coverage": 1.0,
+  "conditional_error": 0.0,
+  "abstention": 0.0,
+  "unconditional_error": 0.0
+ },
+ "valid random": {
+  "comparisons": 2792,
+  "certified": 2792,
+  "wrong": 0,
+  "coverage": 1.0,
+  "conditional_error": 0.0,
+  "abstention": 0.0,
+  "unconditional_error": 0.0
+ },
+ "wrong width": {
+  "comparisons": 1336,
+  "certified": 293,
+  "wrong": 75,
+  "coverage": 0.2193,
+  "conditional_error": 0.256,
+  "abstention": 0.7807,
+  "unconditional_error": 0.0561,
+  "coverage_ci95_game_bootstrap": [
+   0.153,
+   0.291
+  ],
+  "cond_error_ci95_game_bootstrap": [
+   0.112,
+   0.411
+  ],
+  "games": 120,
+  "by_n": {
+   "4": [
+    240,
+    54,
+    5
+   ],
+   "5": [
+    400,
+    76,
+    20
+   ],
+   "6": [
+    360,
+    104,
+    48
+   ],
+   "7": [
+    336,
+    59,
+    2
+   ]
+  },
+  "by_pair_type": {
+   "both close": [
+    328,
+    84,
+    19
+   ],
+   "both open": [
+    200,
+    34,
+    13
+   ],
+   "one of each": [
+    808,
+    175,
+    43
+   ]
+  },
+  "games_with_a_wrong_certificate": 9,
+  "games_with_a_contradiction": 101
+ },
+ "wrong random": {
+  "comparisons": 1336,
+  "certified": 233,
+  "wrong": 72,
+  "coverage": 0.1744,
+  "conditional_error": 0.309,
+  "abstention": 0.8256,
+  "unconditional_error": 0.0539,
+  "coverage_ci95_game_bootstrap": [
+   0.112,
+   0.244
+  ],
+  "cond_error_ci95_game_bootstrap": [
+   0.129,
+   0.493
+  ],
+  "games": 120,
+  "by_n": {
+   "4": [
+    240,
+    50,
+    5
+   ],
+   "5": [
+    400,
+    63,
+    20
+   ],
+   "6": [
+    360,
+    94,
+    47
+   ],
+   "7": [
+    336,
+    26,
+    0
+   ]
+  },
+  "by_pair_type": {
+   "both close": [
+    328,
+    63,
+    16
+   ],
+   "both open": [
+    200,
+    34,
+    13
+   ],
+   "one of each": [
+    808,
+    136,
+    43
+   ]
+  },
+  "games_with_a_wrong_certificate": 7,
+  "games_with_a_contradiction": 101
+ }
+}

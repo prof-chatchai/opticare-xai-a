@@ -1,0 +1,9 @@
+{
+ "instances": 500,
+ "budgets": 2398,
+ "positive": 190,
+ "negative": 195,
+ "tie": 115,
+ "value_mismatch": 0,
+ "cardinality_mismatch": 0
+}

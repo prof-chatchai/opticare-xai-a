@@ -1,0 +1,9 @@
+{
+ "games": 1838,
+ "exact_mismatch_bound": 0,
+ "worst_ratio": 1.3333333333333333,
+ "worst_bound_slack": 3.891820298110627,
+ "supported_restriction_fails": 0,
+ "submodularity_violations": 0,
+ "seconds": 45.0
+}
