@@ -1,0 +1,12 @@
+{
+ "games7": 23,
+ "games9": 11,
+ "disclosure_sets": 534,
+ "mono_mismatch": 0,
+ "super_invalid_minimiser": 0,
+ "super_missing_relation": 0,
+ "sign_rule_mismatch": 0,
+ "x_not_extension": 0,
+ "answer_vs_cover_mismatch": 0,
+ "seconds": 2.3
+}

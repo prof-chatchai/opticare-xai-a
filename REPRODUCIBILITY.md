@@ -1,23 +1,34 @@
 # Reproducibility
 
-## What can be reproduced from this repository alone
+Reference environment: Python 3.11 and `requirements.lock`. SciPy 1.17.0 is excluded because its bundled solver has a presolve defect.
 
-- `pytest tests -v` (small hand-checkable cases for the online baselines).
-- `python examples/two_coordinate_example.py`.
+## One command per step
 
-## What needs the archived input packages
+| Step | Command | What it does |
+|---|---|---|
+| 1 | `pip install -r requirements.lock` | installs the pinned environment |
+| 2 | `python -m pytest` | unit and adversarial tests |
+| 3 | `python scripts/reproduce.py` | recomputes results into `results/` (`--full` adds the exhaustive theorem check) |
+| 4 | `python scripts/verify.py` | compares them with `results/expected/` and rebuilds `evidence/claims.csv` |
+| 5 | `python scripts/build_artifacts.py` | manuscript tables and Figure 2 |
+| 6 | `python scripts/make_result_figures.py` | further figures in PDF, SVG and PNG |
+| 7 | `python scripts/make_notebooks.py` | executes all notebooks |
 
-The experiments read input packages that are not redistributed (see `docs/INPUTS.md`): `SNE27_original_coalition_audit.zip`, `SNE28_bound_transfer_audit.zip`, `OptiCare_R35_verified_evidence.zip` and the recovered R37 package. With them in place:
+CI runs steps 1 to 7 on Linux and Windows.
 
-| Command | Reference result |
-|---|---|
-| `python scripts/online_baseline.py <SNE27.zip> <SNE28.zip> <results.json> <out.json>` | 90 pairs; offline minima 505 / 481 (independent / coupled); online greedy 530 / 496; random order 536.8 / 524.8 on average (200 permutations per pair, seed 20261218); about one minute |
-| `python scripts/analyze.py` | verifies the evidence manifest, writes `docs/game_summary.csv` (27 games; totals 505 and 481; 9 games with a positive saving) |
+## What this repository reproduces
 
-## Environment
+| Result | From this repository | Needs |
+|---|---|---|
+| Theorem checks, dynamic program, box, reductions | recomputed | nothing else |
+| Synthetic games, valid and wrong relations | recomputed from fixed seeds | nothing else |
+| Tables and figures | rebuilt from `results/expected/` | nothing else |
+| Nurse-rostering disclosure counts | checked against stored counts only; `reproduce.py` prints `SKIPPED` | `data/nrp/`, held by the authors (`LICENSE_STATUS.md`) |
+| Nurse-rostering coalition values | not recomputed | public instance files and hours of solver time (`scripts/nrp_recheck.py`) |
+| Totals 505 and 481 of the 27 archived games | not recomputed | two archives, rights under review (`docs/INPUTS.md`) |
 
-Reference run: Python 3.13 and SciPy 1.17.0 (`docs/environment.txt`). The online baselines use the standard library only and exact rational arithmetic, so their output does not depend on floating-point behaviour. The online baseline was re-implemented as a package module on 18 December 2026; on the archived inputs its output file is byte-identical to that of the original script.
+To rebuild `data/nrp/`, download the instances as described in `docs/WP2_nurse_rostering.md` and run the scripts listed in `docs/WP2_v030_extensions.md`.
 
 ## Limits
 
-The inputs are constructed instances. The counts describe a bounded computational setting; they are not evidence of operational performance, and an independent external replication has not been done.
+The games are constructed or come from reduced models. No independent external replication has been done, and no outside expert has reviewed the proofs. Nothing here is evidence of operational or clinical performance.

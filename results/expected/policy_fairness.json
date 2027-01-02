@@ -1,0 +1,33 @@
+{
+ "totals_independent_coupled": {
+  "greedy_released": [
+   530.0,
+   496.0
+  ],
+  "greedy_support_only": [
+   530.0,
+   496.0
+  ],
+  "random_support": [
+   537.6,
+   525.0
+  ],
+  "random_same_pool_as_greedy": [
+   536.8,
+   753.3
+  ]
+ },
+ "draws": 100,
+ "greedy_used_zero_weight": [
+  0,
+  0
+ ],
+ "pools_differ": [
+  0,
+  45
+ ],
+ "box_is_boundary": 27,
+ "box_lower_is_empty": 27,
+ "box_upper_is_grand": 27,
+ "games": 27
+}

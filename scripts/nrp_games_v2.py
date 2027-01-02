@@ -1,11 +1,10 @@
-"""WP2 (v0.3.0 stressor Set B (monotone by construction): env DEMAND_DAYS=1 MIN_CUT=480 MIN_STAFF=2 reproduces the manuscript.)
- coalition-indexed games from PUBLIC nurse-rostering instances (Curtois/Qu benchmark format, schedulingbenchmarks.org/nrp).
+"""WP2: coalition-indexed games from PUBLIC nurse-rostering instances (Curtois/Qu benchmark format, schedulingbenchmarks.org/nrp).
 REDUCED model (not the full benchmark model, values not comparable with published bests):
   hard: one shift/day, max shifts per type, min/max total minutes, forbidden shift successions, days off, max consecutive shifts
   soft: shift-on/off requests, cover under/over penalties.   Omitted: min consecutive shifts, min consecutive days off, max weekends.
 Stressors (all restrictions or penalty-raising => v(S) <= v(S+k), a valid nesting):
   0 ABSENCE (staff 0 off days 0-2), 1 DEMAND_PLUS_ONE (+1 requirement everywhere), 2 CONSEC_MINUS_ONE (max consecutive -1), 3 MINUTES_MINUS_SHIFT (max total minutes -480).
-Usage: python -I scripts/nrp_games_v2.py <instances dir> <out.json> [instance numbers...]   Input files are untrusted data: parsed as text only."""
+Usage: python -I wp2_nrp_games.py <instances dir> <out.json> [instance numbers...]   Input files are untrusted data: parsed as text only."""
 import sys, json, itertools, pathlib, os
 # v2 stressors (provably monotone): 1 = +1 demand on days < DEMAND_DAYS, charged as an extra shortfall e >= req+1-x
 # with the over-cover penalty still measured against the ORIGINAL requirement, so every schedule's cost can only rise;

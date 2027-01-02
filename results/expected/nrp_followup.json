@@ -1,0 +1,266 @@
+{
+ "A": {
+  "games": 11,
+  "pairs": 66,
+  "full_per_pair": 528,
+  "full_joint": 154,
+  "box_equals_v0_vN": true,
+  "totals": {
+   "independent": {
+    "minimum": 316,
+    "dp": 316,
+    "greedy": 316,
+    "online": 363,
+    "rnd": 408.0,
+    "joint": 124,
+    "stored_mismatch": 0
+   },
+   "matching": {
+    "minimum": 257,
+    "dp": 257,
+    "greedy": 257,
+    "online": 330,
+    "rnd": 359.1,
+    "joint": 97,
+    "stored_mismatch": 0
+   },
+   "lattice": {
+    "minimum": 200,
+    "dp": 200,
+    "greedy": 200,
+    "online": 282,
+    "rnd": 316.3,
+    "joint": 94,
+    "stored_mismatch": 0
+   }
+  },
+  "without_instance_1": {
+   "independent": 285,
+   "matching": 233,
+   "lattice": 181
+  },
+  "per_game": {
+   "1": {
+    "independent": 31,
+    "independent_joint": 11,
+    "matching": 24,
+    "matching_joint": 11,
+    "lattice": 19,
+    "lattice_joint": 10
+   },
+   "10": {
+    "independent": 28,
+    "independent_joint": 11,
+    "matching": 23,
+    "matching_joint": 8,
+    "lattice": 18,
+    "lattice_joint": 8
+   },
+   "11": {
+    "independent": 27,
+    "independent_joint": 11,
+    "matching": 21,
+    "matching_joint": 8,
+    "lattice": 16,
+    "lattice_joint": 7
+   },
+   "12": {
+    "independent": 28,
+    "independent_joint": 11,
+    "matching": 23,
+    "matching_joint": 8,
+    "lattice": 18,
+    "lattice_joint": 8
+   },
+   "18": {
+    "independent": 27,
+    "independent_joint": 11,
+    "matching": 22,
+    "matching_joint": 7,
+    "lattice": 16,
+    "lattice_joint": 6
+   },
+   "2": {
+    "independent": 30,
+    "independent_joint": 12,
+    "matching": 25,
+    "matching_joint": 10,
+    "lattice": 19,
+    "lattice_joint": 10
+   },
+   "3": {
+    "independent": 29,
+    "independent_joint": 12,
+    "matching": 23,
+    "matching_joint": 9,
+    "lattice": 18,
+    "lattice_joint": 9
+   },
+   "4": {
+    "independent": 28,
+    "independent_joint": 12,
+    "matching": 23,
+    "matching_joint": 8,
+    "lattice": 18,
+    "lattice_joint": 8
+   },
+   "5": {
+    "independent": 28,
+    "independent_joint": 11,
+    "matching": 23,
+    "matching_joint": 8,
+    "lattice": 18,
+    "lattice_joint": 8
+   },
+   "6": {
+    "independent": 30,
+    "independent_joint": 11,
+    "matching": 25,
+    "matching_joint": 10,
+    "lattice": 20,
+    "lattice_joint": 10
+   },
+   "7": {
+    "independent": 30,
+    "independent_joint": 11,
+    "matching": 25,
+    "matching_joint": 10,
+    "lattice": 20,
+    "lattice_joint": 10
+   }
+  },
+  "stored_totals": {
+   "independent": 316,
+   "matching": 257,
+   "lattice": 200
+  }
+ },
+ "B": {
+  "games": 10,
+  "pairs": 60,
+  "full_per_pair": 480,
+  "full_joint": 140,
+  "box_equals_v0_vN": true,
+  "totals": {
+   "independent": {
+    "minimum": 319,
+    "dp": 319,
+    "greedy": 319,
+    "online": 349,
+    "rnd": 387.6,
+    "joint": 117,
+    "stored_mismatch": 0
+   },
+   "matching": {
+    "minimum": 239,
+    "dp": 239,
+    "greedy": 239,
+    "online": 300,
+    "rnd": 342.8,
+    "joint": 102,
+    "stored_mismatch": 0
+   },
+   "lattice": {
+    "minimum": 202,
+    "dp": 202,
+    "greedy": 202,
+    "online": 261,
+    "rnd": 303.7,
+    "joint": 99,
+    "stored_mismatch": 0
+   }
+  },
+  "without_instance_1": {
+   "independent": 286,
+   "matching": 218,
+   "lattice": 184
+  },
+  "per_game": {
+   "1": {
+    "independent": 33,
+    "independent_joint": 12,
+    "matching": 21,
+    "matching_joint": 10,
+    "lattice": 18,
+    "lattice_joint": 8
+   },
+   "11": {
+    "independent": 30,
+    "independent_joint": 11,
+    "matching": 25,
+    "matching_joint": 10,
+    "lattice": 20,
+    "lattice_joint": 10
+   },
+   "12": {
+    "independent": 28,
+    "independent_joint": 12,
+    "matching": 23,
+    "matching_joint": 8,
+    "lattice": 18,
+    "lattice_joint": 8
+   },
+   "18": {
+    "independent": 30,
+    "independent_joint": 12,
+    "matching": 25,
+    "matching_joint": 10,
+    "lattice": 20,
+    "lattice_joint": 10
+   },
+   "2": {
+    "independent": 34,
+    "independent_joint": 12,
+    "matching": 25,
+    "matching_joint": 11,
+    "lattice": 22,
+    "lattice_joint": 11
+   },
+   "3": {
+    "independent": 30,
+    "independent_joint": 11,
+    "matching": 22,
+    "matching_joint": 9,
+    "lattice": 18,
+    "lattice_joint": 9
+   },
+   "4": {
+    "independent": 34,
+    "independent_joint": 12,
+    "matching": 23,
+    "matching_joint": 10,
+    "lattice": 22,
+    "lattice_joint": 10
+   },
+   "5": {
+    "independent": 34,
+    "independent_joint": 12,
+    "matching": 25,
+    "matching_joint": 11,
+    "lattice": 24,
+    "lattice_joint": 10
+   },
+   "6": {
+    "independent": 33,
+    "independent_joint": 11,
+    "matching": 25,
+    "matching_joint": 11,
+    "lattice": 20,
+    "lattice_joint": 11
+   },
+   "7": {
+    "independent": 33,
+    "independent_joint": 12,
+    "matching": 25,
+    "matching_joint": 12,
+    "lattice": 20,
+    "lattice_joint": 12
+   }
+  },
+  "stored_totals": {
+   "independent": 319,
+   "matching": 239,
+   "lattice": 202
+  }
+ }
+}

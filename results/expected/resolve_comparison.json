@@ -1,0 +1,205 @@
+{
+ "A": {
+  "1": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "10": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "11": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "12": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "18": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "2": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "3": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "4": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "5": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "6": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "7": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  }
+ },
+ "B": {
+  "1": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "11": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "12": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "18": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "2": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "3": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "4": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "5": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "6": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "7": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  }
+ },
+ "sens10": {
+  "1": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "11": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "18": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "2": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "3": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "4": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "5": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "6": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "7": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  }
+ },
+ "local1": {
+  "1": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "11": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "18": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "2": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "3": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "4": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "5": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "6": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  },
+  "7": {
+   "values": 16,
+   "equal": 16,
+   "proved": 16
+  }
+ }
+}

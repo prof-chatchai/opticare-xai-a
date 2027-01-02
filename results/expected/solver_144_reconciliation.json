@@ -1,0 +1,14 @@
+{
+ "scenarios": 144,
+ "same_scenarios": 144,
+ "same_reference_value": 144,
+ "crosstab": {
+  "wrapper match / matrix match": 84,
+  "wrapper match / matrix infeasible": 43,
+  "wrapper wrong / matrix wrong": 12,
+  "wrapper refused / matrix wrong": 5
+ },
+ "refusal_reasons": {
+  "Secondary-stage selected plan violates certified lexicographic primary optimum": 5
+ }
+}

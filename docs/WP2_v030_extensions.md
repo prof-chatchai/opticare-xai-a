@@ -31,7 +31,7 @@ python -I scripts/wp4_vc_reduction.py
 |---|---|---|---|---|
 | Set A (66 comparisons, no ties) | 316 | 257 (-18.7%) | 200 (-36.7%) | all 176 values proven optimal; same values as the default-gap run |
 | Set A, cover weights / 10 | 317 | 258 (-18.6%) | 200 (-36.9%) | no sign changes; 2 comparisons change counts |
-| Set B (60 comparisons, 2 ties) | 319 | 239 (-25.1%) | 202 (-36.7%) | 160 values proven optimal |
+| Set B (60 comparisons, 2 ties) | 319 | 239 (-25.1%) | 202 (-36.7%) | 160 values proven optimal; 202 allows supported coalitions only, the minimum over all coalitions is 198 (`results/expected/lattice_all.json`) |
 | Theorem 1 reduction | | | | 60 graphs, 0 mismatches |
 
 The independent and matching counts agree with `scripts/wp2_nrp_disclosure.py` (vertex enumeration) on every comparison of Set A and Set B.

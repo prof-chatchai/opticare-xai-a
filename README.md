@@ -1,61 +1,72 @@
-# opticare-xai-a
+# Minimum disclosure for certified pairwise Shapley rankings
 
-## Overview
+Code and derived data for the manuscript "Certifying pairwise Shapley rankings in coupled optimization systems: structural evidence and minimum disclosure".
 
-Scripts that reproduce the counts reported in Manuscript A: the amount of evidence that must be disclosed to certify pairwise Shapley attribution rankings in constrained workforce-optimization games, when coalition problems share structural constraints.
+**Status: release candidate (0.4.0rc1), not released.** The last release is v0.3.2. Open licence points are in `LICENSE_STATUS.md`.
 
-Authors: Chatchai Tritham, Chattabhorn Tritham and Pichitpong Soontornpipit (corresponding author).
+The question: how few coalition values must be known exactly to certify which of two players has the larger Shapley value, when order relations between coalition values are known?
 
-Status: research prototype. The inputs are constructed instances; nothing here is clinically validated, and no result should be read as evidence of operational performance. The archived input packages are not redistributed (see `docs/INPUTS.md`).
+## Quick start
 
-## Installation
-
-```bash
-pip install -e .          # package with the online baselines (standard library only)
-pip install -e ".[solver]"  # adds NumPy and SciPy for the matrix-level MILP rerun
-pip install -e ".[dev]"     # pytest and formatters
-```
-
-Reference environment: Python 3.13 and SciPy 1.17.0 (`docs/environment.txt`).
-
-## Quickstart
-
-With the three input files described in `docs/INPUTS.md` in place:
+Python 3.11 is required.
 
 ```bash
-python scripts/online_baseline.py SNE27_original_coalition_audit.zip \
-    SNE28_bound_transfer_audit.zip results.json online_baseline_results.json
+pip install -r requirements.lock
+python -m pytest                  # unit and adversarial tests
+python scripts/reproduce.py       # recompute the checks and the synthetic studies (a few minutes)
+python scripts/verify.py          # compare with results/expected; add the path of main.tex to check the text
+python scripts/make_result_figures.py   # draw the figures
 ```
 
-Reference output (90 pairwise comparisons): the offline minima total 505 disclosures under independent evidence and 481 under coupled evidence. The online greedy policy, which does not know the true values or the target sign, needs 530 and 496; a uniformly random order needs 536.8 and 524.8 on average over 200 permutations per pair (seed 20261218). The coupled system is better than the independent one on 18 pairs and worse on none under the greedy policy. The run takes about one minute.
+`python scripts/reproduce.py --full` also runs the exhaustive test of the incomplete-games theorem (about two more minutes).
 
-## Repository Structure
+## Certify one comparison
 
-- `src/opticare_xai_a/`: package; `online_baseline.py` holds the greedy and random disclosure baselines
-- `scripts/`: command-line scripts for the experiments (`run.py`, `independent.py`, `fresh_oracle.py`, `oracle_crosscheck.py`, `milp_check.py`, `analyze.py`, `figures_r35.py`, `make_figures.py`, `verify_math.py`, `online_baseline.py`)
-- `tests/`: unit tests for the online baselines
-- `docs/`: input description, the reference environment, and `WP2_v030_extensions.md` (v0.3.0 nurse-rostering scripts: zero-gap re-solves, LP counter, Set B, sensitivity, reduction check)
+```python
+from opticare_xai_a.certificate import certify
 
-## Examples
-
-None yet. `tests/test_online_baseline.py` contains two-coordinate cases that can be checked by hand.
-
-## Notebooks
-
-None.
-
-## Testing
-
-```bash
-pytest tests -v
+# sign of x_a - x_b with both values in [0, 1] and the relation x_b <= x_a
+print(certify({"a": 1, "b": -1}, 0, 1, relations=[("b", "a")]))                       # REFUSED: a tie is possible
+print(certify({"a": 1, "b": -1}, 0, 1, relations=[("b", "a")], disclosed={"a": 1, "b": 0}))  # POSITIVE
 ```
 
-The tests cover the bound computation, the sign-certification rule and both policies on small cases. They do not re-run the archived experiments.
+`certify` uses rational arithmetic only. It raises `EvidenceError` for floats, values outside the box, reversed bounds, unknown coordinates and contradictory relations. Relations may share coordinates. **It cannot detect every false relation:** in the prospective study, 75 of 293 certificates issued under a wrong relation were wrong.
 
-## Citation
+## Contents
 
-No citation is available yet. Please cite the manuscript once it is published.
+| Path | Purpose |
+|---|---|
+| `src/opticare_xai_a/certificate.py` | validated exact certificates |
+| `src/opticare_xai_a/online_baseline.py` | online baselines for the archived games, now with input checks |
+| `scripts/` | experiments, theorem checks, tables and figure |
+| `notebooks/` | nine notebooks, `00` to `08`, stored without outputs; `python scripts/make_notebooks.py` executes them |
+| `results/expected/` | reference results |
+| `figures/` | figures in PDF, SVG and PNG, with `FIGURE_MANIFEST.csv` (source and script of each) |
+| `evidence/claims.csv` | each number quoted in the manuscript, its result file and script |
+| `docs/` | inputs, provenance |
 
-## License
+## What cannot be reproduced from here
 
-MIT, see `LICENSE`.
+- The totals 505 and 481 of the 27 archived games need two archives whose redistribution is not cleared (`docs/INPUTS.md`). With them, run `scripts/audit_archived_inputs.py`.
+- The nurse-rostering counts need the coalition values in `data/nrp/`, which are not distributed because the rights are not settled. Steps that need them print `SKIPPED`; the stored counts are in `results/expected/`. Rebuilding the values needs the original instance files and hours of solver time (`scripts/nrp_recheck.py`).
+
+`REPRODUCIBILITY.md` lists what is recomputed and what is not.
+
+## Bounds from linear relaxations
+
+`scripts/lp_bounds.py` needs the original instance files. On these reduced models the relaxation bounds save more disclosures than nesting: 132 and 166 against 200 and 198.
+
+## Known differences from release v0.3.2
+
+See also `CHANGELOG.md`.
+
+- The lattice total of the second stressor set is 198. The release documentation gives 202, which counts supported coalitions only.
+- `online_baseline.py` in the release accepts values outside the box, components that share a coordinate, and reversed intervals. The archived results are not affected.
+
+## Limits
+
+The games are constructed or derived from reduced models. Nothing here is validated for operational or clinical use.
+
+## Authors and citation
+
+Chatchai Tritham, Chattabhorn Tritham and Pichitpong Soontornpipit (corresponding author). See `CITATION.cff`. Parts of the code were written with a large language model; the manuscript declares the details.
